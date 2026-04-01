@@ -1,0 +1,10 @@
+.spotlight-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Altındaki butonların tıklanmasını engellemez */
+  z-index: 9999; /* En üstte durur ama etkileşim yapmaz */
+  transition: background 0.05s ease;
+}
