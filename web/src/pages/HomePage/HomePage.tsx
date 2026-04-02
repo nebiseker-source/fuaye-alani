@@ -7,9 +7,11 @@ import { Star, ChevronRight, MapPin, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import './HomePage.css';
 
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '/api').replace(/\/$/, '');
+
 // API'den verileri çeken merkezi fonksiyon (Global Fetch)
 const fetchPlays = async () => {
-  const response = await fetch('http://localhost:5000/api/plays');
+  const response = await fetch(`${API_BASE_URL}/plays`);
   if (!response.ok) throw new Error('Sahne Hazırlanamadı! API Bağlantısı Hatası.');
   return response.json();
 };

@@ -1,13 +1,10 @@
 import React from 'react';
-import { useParams } from 'react-router-dom';
-import { Star, Clock, Calendar, MapPin, Share2, Heart, Play } from 'lucide-react';
+import { Star, Clock, Calendar, MapPin } from 'lucide-react';
 import Navbar from '../../components/Navbar';
 import SeatMap from '../../components/SeatMap';
 import './PlayDetailPage.css';
 
 const PlayDetailPage: React.FC = () => {
-  const { id } = useParams<{ id: string }>();
-
   // Mock Data (Normalde API'den gelecek)
   const playData = {
     title: "Bir Delinin Hatıra Defteri",
